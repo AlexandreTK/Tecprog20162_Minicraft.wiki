@@ -289,11 +289,4 @@ This document is a list of code conventions to be used at AgeOfInternet project.
     //good example
     /*
     * Objective: Main class application.
-    * Last Modification: 15/08/2016.
-    * Modifier: Caio Felipe Dias Nunes.
-    */
-
-    //bad example
-    /*
-    * Objective: Main class application.
     */
