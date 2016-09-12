@@ -1,4 +1,4 @@
-
+``` Java
 	private void renderFocusNagger() {
 		String msg = "Click to focus!";
 		int xx = (WIDTH - msg.length() * 8) / 2;
@@ -25,3 +25,4 @@
 			Font.draw(msg, screen, xx, yy, Color.get(5, 555, 555, 555));
 		}
 	}
+```
