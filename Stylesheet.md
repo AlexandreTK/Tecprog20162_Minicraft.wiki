@@ -287,6 +287,6 @@ This document is a list of code conventions to be used at AgeOfInternet project.
 **4.3** The header should contain objective of the class, date and author of the last modification.
 
     //good example
-    /*
-    * Objective: Main class application.
-    */
+    
+    // Objective: Main class application.
+    
